@@ -1,0 +1,21 @@
+$ mongosh "$MONGODB_URI" --quiet --file tests/audit.js
+sellers 100
+customers 5000
+products 4000
+carts 400
+orders 6000
+products.seller.id -> sellers: 0 errors
+carts.customerId -> customers: 0 errors
+carts.items.productId -> products: 0 errors
+orders.customerId -> customers: 0 errors
+orders.items.productId -> products: 0 errors
+orders.items.sellerId -> sellers: 0 errors
+[
+  {
+    _id: null,
+    distinct: 3845,
+    lines: 17839,
+    most: 298,
+    once: 512
+  }
+]

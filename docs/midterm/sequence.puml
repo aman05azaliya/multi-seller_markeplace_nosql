@@ -1,0 +1,22 @@
+@startuml
+skinparam dpi 190
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontColor #15324A
+skinparam sequenceArrowColor #174965
+skinparam sequenceLifeLineBorderColor #62829A
+skinparam participantBackgroundColor #ECF4FA
+skinparam participantBorderColor #537C99
+skinparam actorBorderColor #143551
+skinparam databaseBackgroundColor #ECF4FA
+skinparam databaseBorderColor #537C99
+skinparam ParticipantPadding 35
+hide footbox
+actor Buyer
+participant "Marketplace app" as App
+database "MongoDB" as DB
+Buyer -> App: Open notebook
+App -> DB: products.findOne({_id, status: "active"}, projection)
+DB --> App: Title, description, price, stock, seller name
+App --> Buyer: 3,790 KZT, 80 in stock, Qala Stationery
+@enduml

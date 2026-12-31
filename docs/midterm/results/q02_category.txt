@@ -1,0 +1,5 @@
+$ mongosh "$MONGODB_URI" --quiet --file queries/midterm/q02_category.js
+20 listings, first three (tiyn)
+60000  A4 Folder - Mint  Saryarka Store
+60000  A4 Folder - White  Qala Select
+60000  A4 Folder - Olive  Samal Stationery

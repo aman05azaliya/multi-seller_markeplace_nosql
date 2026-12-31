@@ -1,0 +1,5 @@
+$ mongosh "$MONGODB_URI" --quiet --file queries/midterm/q03_history.js
+19 orders, latest three (tiyn)
+2026-11-28T06:24:47.000Z  confirmed  1468700
+2026-11-17T06:55:27.000Z  completed  3956900
+2026-10-12T02:38:17.000Z  completed  2522800

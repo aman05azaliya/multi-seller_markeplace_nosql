@@ -1,0 +1,8 @@
+$ mongosh "$MONGODB_URI" --quiet --file queries/midterm/q09_first_carts.js
+{
+  acknowledged: true,
+  insertedIds: {
+    '0': ObjectId('65b141000000000000000007'),
+    '1': ObjectId('65b141000000000000000008')
+  }
+}

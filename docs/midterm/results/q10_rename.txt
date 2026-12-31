@@ -1,0 +1,2 @@
+$ mongosh "$MONGODB_URI" --quiet --file queries/midterm/q10_rename.js
+Seller changes: 1 / listing changes: 40

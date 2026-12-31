@@ -1,0 +1,10 @@
+$ mongosh "$MONGODB_URI" --quiet --file queries/midterm/q01_product.js
+{
+  title: 'A5 Dotted Notebook',
+  description: 'A notebook with 160 dotted pages and a green cover.',
+  priceMinor: Long('379000'),
+  stock: 80,
+  seller: {
+    displayName: 'Qala Stationery'
+  }
+}

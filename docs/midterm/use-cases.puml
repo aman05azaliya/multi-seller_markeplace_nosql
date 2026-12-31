@@ -1,0 +1,38 @@
+@startuml
+!pragma layout smetana
+left to right direction
+skinparam dpi 180
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam defaultFontColor #15324A
+skinparam usecaseBackgroundColor #ECF4FA
+skinparam usecaseBorderColor #537C99
+skinparam rectangleBorderColor #839BB0
+skinparam actorBorderColor #143551
+skinparam actorBackgroundColor white
+skinparam arrowColor #537C99
+skinparam nodesep 14
+skinparam ranksep 45
+actor Buyer
+actor Seller
+rectangle "Marketplace" {
+ usecase "1. Open a listing" as one
+ usecase "2. Browse a category" as two
+ usecase "3. Read order history" as three
+ usecase "4. Confirm an order" as four
+ usecase "5. Edit a cart" as five
+ usecase "6. View cart prices" as six
+ usecase "7. See incoming items" as seven
+ usecase "8. Edit price or stock" as eight
+ usecase "Rename the shop" as rename
+}
+Buyer -- one
+Buyer -- two
+Buyer -- three
+Buyer -- four
+Buyer -- five
+Buyer -- six
+Seller -- seven
+Seller -- eight
+Seller -- rename
+@enduml

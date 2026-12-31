@@ -1,0 +1,16 @@
+$ node app/listing.js
+Q01 before {
+  title: 'A5 Dotted Notebook',
+  description: 'A notebook with 160 dotted pages and a green cover.',
+  priceMinor: 399000,
+  stock: 78,
+  seller: { displayName: 'Qala Paper' }
+}
+Q08 write { title: 'A5 Dotted Notebook', priceMinor: 409000, stock: 78 }
+Q01 after {
+  title: 'A5 Dotted Notebook',
+  description: 'A notebook with 160 dotted pages and a green cover.',
+  priceMinor: 409000,
+  stock: 78,
+  seller: { displayName: 'Qala Paper' }
+}

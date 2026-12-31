@@ -1,0 +1,4 @@
+$ mongosh "$MONGODB_URI" --quiet --file queries/midterm/q07_seller.js
+65b141000000000000000006  2 x A5 Dotted Notebook
+65b14100000000000000c355  3 x Cushion Cover - Olive
+65b14100000000000000da7a  4 x Glass Jug - Sand

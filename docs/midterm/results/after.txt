@@ -1,0 +1,2 @@
+$ mongosh "$MONGODB_URI" --quiet --file tests/after.js
+PASS: stock 78 and 1, no spent cart, saved price 379000, current price 409000

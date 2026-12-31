@@ -1,0 +1,3 @@
+$ mongosh "$MONGODB_URI" --quiet --file tests/reject.js
+MongoServerError 121: Document failed validation
+{"operatorName":"$and","clausesNotSatisfied":[{"index":0,"details":{"operatorName":"$jsonSchema","schemaRulesNotSatisfied":[{"operatorName":"properties","propertiesNotSatisfied":[{"propertyName":"items","details":[{"operatorName":"items","reason":"At least one item did not match the sub-schema","itemIndex":0,"details":[{"operatorName":"properties","propertiesNotSatisfied":[{"propertyName":"qty","details":[{"operatorName":"maximum","specifiedAs":{"maximum":5},"reason":"comparison failed","consideredValue":6}]}]}]}]}]}]}}]}

@@ -1,0 +1,8 @@
+$ mongosh "$MONGODB_URI" --quiet --file queries/midterm/q04_quantity.js
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}

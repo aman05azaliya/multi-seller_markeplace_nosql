@@ -1,0 +1,4 @@
+$ mongosh "$MONGODB_URI" --quiet --file queries/midterm/q11_filter.js
+79000  Gel Pen Set - Sand  Tulpar Market
+80000  Gel Pen Set - Coral  Steppe Goods
+80000  Gel Pen Set - Coral  Altai Corner

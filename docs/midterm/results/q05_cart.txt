@@ -1,0 +1,3 @@
+$ mongosh "$MONGODB_URI" --quiet --file queries/midterm/q05_cart.js
+{"title":"A5 Dotted Notebook","qty":2,"unit":379000,"amount":758000,"available":true}
+{"title":"USB-C Cable - Sand","qty":1,"unit":218000,"amount":218000,"available":true}

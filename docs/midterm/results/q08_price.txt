@@ -1,0 +1,6 @@
+$ mongosh "$MONGODB_URI" --quiet --file queries/midterm/q08_price.js
+{
+  title: 'A5 Dotted Notebook',
+  priceMinor: Long('399000'),
+  stock: 78
+}
