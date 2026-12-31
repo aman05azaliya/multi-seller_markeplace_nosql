@@ -1,0 +1,12 @@
+db = db.getSiblingDB("marketplace_midterm");
+const order=db.orders.findOne({_id:ObjectId("65b141000000000000000006")});
+assert.strictEqual(+order.totalMinor,976000);
+assert.strictEqual(order.items.length,2);
+assert.strictEqual(+order.items[0].unitPriceMinor,379000);
+const book=db.products.findOne({_id:order.items[0].productId});
+assert.strictEqual(book.stock,78);
+assert.strictEqual(+book.priceMinor,409000);
+assert.strictEqual(book.seller.displayName,"Qala Paper");
+assert.strictEqual(db.products.findOne({_id:order.items[1].productId}).stock,1);
+assert.strictEqual(db.carts.countDocuments({customerId:order.customerId}),0);
+print("PASS: stock 78 and 1, no spent cart, saved price 379000, current price 409000");

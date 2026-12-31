@@ -1,0 +1,5 @@
+{
+  "_id": {"$oid": "65b141000000000000000003"},
+  "name": "Amina Saparova",
+  "email": "amina.saparova@example.com"
+}

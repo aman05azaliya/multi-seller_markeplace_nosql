@@ -1,0 +1,13 @@
+{
+  "_id": {"$oid": "65b141000000000000000002"},
+  "title": "A5 Dotted Notebook",
+  "description": "A notebook with 160 dotted pages and a green cover.",
+  "category": "stationery",
+  "priceMinor": {"$numberLong": "379000"},
+  "stock": {"$numberInt": "80"},
+  "status": "active",
+  "seller": {
+    "id": {"$oid": "65b141000000000000000001"},
+    "displayName": "Qala Stationery"
+  }
+}

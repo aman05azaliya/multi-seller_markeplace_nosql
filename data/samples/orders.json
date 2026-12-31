@@ -1,0 +1,16 @@
+{
+  "_id": {"$oid": "65b141000000000000000005"},
+  "customerId": {"$oid": "65b141000000000000000003"},
+  "createdAt": {"$date": "2026-02-05T11:30:00Z"},
+  "status": "confirmed",
+  "totalMinor": {"$numberLong": "698000"},
+  "items": [
+    {
+      "productId": {"$oid": "65b141000000000000000002"},
+      "sellerId": {"$oid": "65b141000000000000000001"},
+      "titleAtPurchase": "A5 Dotted Notebook",
+      "unitPriceMinor": {"$numberLong": "349000"},
+      "qty": {"$numberInt": "2"}
+    }
+  ]
+}
